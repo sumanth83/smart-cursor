@@ -1,0 +1,31 @@
+Create a folder with Screen  #folder name is up to you
+
+Then create a file with .py    #eg:screen.py
+
+Copy the info which contains in screen.py in your py file.
+
+Ensure python is already installed in machine
+
+To check already installed or not-----> Go to cmd
+
+Then python --version
+
+Open command line in your folder which you created 
+
+Post go to your file path in command line.
+
+Then execute the command ------pip install pyautogui
+
+Post execute python.ey
+
+It will start to move cursor automatically.
+
+To stop just clcik on the command line and type ctrl+c
+
+No need to install each and every time in your project repo
+
+Just insert screen.py file into your project repo and in command line 
+
+execute python screen.py
+
+
